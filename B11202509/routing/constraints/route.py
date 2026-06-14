@@ -1,0 +1,2 @@
+DEFAULT_MAX_LEG_KM = 120.0
+

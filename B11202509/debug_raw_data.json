@@ -1,0 +1,83 @@
+[
+    {
+        "uid": "MOCK_Taipei_000",
+        "name": "Taipei 站點 1",
+        "lat": 25.028599982181397,
+        "lon": 121.56256652599531,
+        "capacity": 40,
+        "available_bikes": 1,
+        "available_spaces": 39
+    },
+    {
+        "uid": "MOCK_Taipei_001",
+        "name": "Taipei 站點 2",
+        "lat": 25.044311826142458,
+        "lon": 121.57566336669484,
+        "capacity": 40,
+        "available_bikes": 37,
+        "available_spaces": 3
+    },
+    {
+        "uid": "MOCK_Taipei_002",
+        "name": "Taipei 站點 3",
+        "lat": 25.02524533016979,
+        "lon": 121.56776228440646,
+        "capacity": 20,
+        "available_bikes": 11,
+        "available_spaces": 9
+    },
+    {
+        "uid": "MOCK_Taipei_003",
+        "name": "Taipei 站點 4",
+        "lat": 25.045508120439504,
+        "lon": 121.56582283002368,
+        "capacity": 50,
+        "available_bikes": 4,
+        "available_spaces": 46
+    },
+    {
+        "uid": "MOCK_Taipei_004",
+        "name": "Taipei 站點 5",
+        "lat": 25.0253565279657,
+        "lon": 121.57206656956433,
+        "capacity": 40,
+        "available_bikes": 2,
+        "available_spaces": 38
+    },
+    {
+        "uid": "MOCK_Taipei_005",
+        "name": "Taipei 站點 6",
+        "lat": 25.01972424912653,
+        "lon": 121.57178529973254,
+        "capacity": 40,
+        "available_bikes": 20,
+        "available_spaces": 20
+    },
+    {
+        "uid": "MOCK_Taipei_006",
+        "name": "Taipei 站點 7",
+        "lat": 25.04303539226986,
+        "lon": 121.55641217788504,
+        "capacity": 20,
+        "available_bikes": 0,
+        "available_spaces": 20
+    },
+    {
+        "uid": "MOCK_Taipei_007",
+        "name": "Taipei 站點 8",
+        "lat": 25.035113198108395,
+        "lon": 121.57871744272398,
+        "capacity": 20,
+        "available_bikes": 2,
+        "available_spaces": 18
+    },
+    {
+        "uid": "MOCK_Taipei_008",
+        "name": "Taipei 站點 9",
+        "lat": 25.04295873554735,
+        "lon": 121.55338910104079,
+        "capacity": 50,
+        "available_bikes": 46,
+        "available_spaces": 4
+    }
+]
